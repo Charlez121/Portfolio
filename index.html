@@ -10,6 +10,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        // apply saved/system theme before paint to avoid a flash
+        (function () {
+            var t = localStorage.getItem('theme');
+            if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
     <link rel="stylesheet" href="Style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
@@ -30,6 +38,11 @@
         </nav>
         <a class="nav-cta" href="CV/Charles-Rendora-Resume.pdf" download>Resume <i class="fa-solid fa-arrow-down"></i></a>
     </header>
+
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <i class="fa-solid fa-moon"></i>
+        <i class="fa-solid fa-sun"></i>
+    </button>
 
     <!-- HERO -->
     <section class="hero" id="home">
@@ -116,7 +129,7 @@
                 <div class="skills-grid">
                     <div class="skill-card">
                         <i class="fa-brands fa-react skill-icon"></i>
-                        <span class="skill-name">React</span>
+                        <span class="skill-name">HTML, CSS</span>
                         <span class="skill-tag">UI components</span>
                     </div>
                     <div class="skill-card">
@@ -211,7 +224,7 @@
                         <li>Connected frontend, backend and database into one working full-stack application.</li>
                     </ul>
                     <ul class="project-stack">
-                        <li>React</li><li>Node.js</li><li>MySQL</li><li>Figma</li>
+                        <li>Html</li><li>Css</li><li>Node.js</li><li>MySQL</li><li>Figma</li>
                     </ul>
                     <div class="project-links">
                         <a class="btn btn-primary" href="https://urbn-thrift.vercel.app" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-right"></i></a>

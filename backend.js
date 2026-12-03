@@ -40,3 +40,11 @@ emailCard.addEventListener('click', () => {
         setTimeout(() => { emailNote.textContent = 'Click to copy'; }, 2000);
     });
 });
+
+// Dark mode toggle
+const themeToggle = document.getElementById('theme-toggle');
+themeToggle.addEventListener('click', () => {
+    const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+});
