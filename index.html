@@ -4,153 +4,358 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Charles Q. Rendora — Junior Full-Stack Web Developer &amp; Software Engineer</title>
+    <meta name="description" content="Charles Q. Rendora — Junior Full-Stack Web Developer and Junior Software Engineer from Quezon City. React, Node.js, Express, MySQL and Java.">
     <link rel="icon" type="image/jpeg" href="IMAGES/robloxdsa.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="Style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
 
-    <header>
+    <!-- Floating nav -->
+    <header class="topbar">
+        <a href="#home" class="logo" aria-label="Back to top">CQ<span>.</span></a>
         <nav>
             <ul class="nav-links">
-            <li><a href="#home" title="Home"><i class="fa-solid fa-house"></i></a></li>
-            <li><a href="#skills" title="Skills"><i class="fa-solid fa-lightbulb"></i></a></li>
-            <li><a href="#about" title="About"><i class="fa-solid fa-circle-info"></i></a></li>
-            <li><a href="#contact" title="Contact"><i class="fa-solid fa-phone"></i></a></li>
+                <li><a href="#home" title="Home"><i class="fa-solid fa-house"></i><span>Home</span></a></li>
+                <li><a href="#skills" title="Skills"><i class="fa-solid fa-layer-group"></i><span>Stack</span></a></li>
+                <li><a href="#projects" title="Projects"><i class="fa-solid fa-folder-open"></i><span>Work</span></a></li>
+                <li><a href="#about" title="About"><i class="fa-solid fa-user"></i><span>About</span></a></li>
+                <li><a href="#contact" title="Contact"><i class="fa-solid fa-paper-plane"></i><span>Contact</span></a></li>
             </ul>
         </nav>
-        <div class="logo">CQ</div>
+        <a class="nav-cta" href="CV/Charles-Rendora-Resume.pdf" download>Resume <i class="fa-solid fa-arrow-down"></i></a>
     </header>
 
-    <section class="home-section" id="home">
-        <div class="header-photo">
-            <img src="IMAGES/1byb1.jpg" alt="Charles Q. Rendora" class="bio-img">
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <div class="availability">
+                <span class="status-dot"></span>
+                Open to junior roles · Quezon City, PH
+            </div>
+
+            <h1 class="hero-name">
+                <span class="line">Charles</span>
+                <span class="line"><em>Rendora</em><span class="accent-dot">.</span></span>
+            </h1>
+
+            <p class="hero-role">
+                Junior <strong>Full-Stack Web Developer</strong> &amp; <strong>Software Engineer</strong>
+                building simple, reliable, practical web apps — from the React frontend
+                to the <em>database</em>.
+            </p>
+
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#projects">See my work <i class="fa-solid fa-arrow-right"></i></a>
+                <a class="btn btn-ghost" href="CV/Charles-Rendora-Resume.pdf" download><i class="fa-solid fa-download"></i> Download CV</a>
+            </div>
         </div>
 
-        <div class="role-labels">
-            <span class="role-item">Junior Web Developer</span>
-            <span class="role-item">Junior Software Engineer</span>
+        <div class="hero-visual">
+            <div class="photo-frame">
+                <img src="IMAGES/1byb1.jpg" alt="Portrait of Charles Q. Rendora" class="bio-img">
+                <div class="sticker">
+                    <svg viewBox="0 0 100 100" aria-hidden="true">
+                        <defs>
+                            <path id="circle" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0" />
+                        </defs>
+                        <text><textPath href="#circle">REACT · NODE.JS · MYSQL · JAVA · </textPath></text>
+                    </svg>
+                    <i class="fa-solid fa-mug-hot"></i>
+                </div>
+            </div>
+
+            <!-- Signature element: the portfolio as an API response -->
+            <div class="api-card">
+                <div class="api-head">
+                    <span class="method">GET</span>
+                    <span class="endpoint">/api/v1/developers/charles</span>
+                    <span class="status-code">200 OK</span>
+                </div>
+<pre class="api-body" id="api-body"><code>{
+  <span class="k">"name"</span>: <span class="s">"Charles Q. Rendora"</span>,
+  <span class="k">"role"</span>: <span class="s">"Junior Full-Stack Dev"</span>,
+  <span class="k">"frontend"</span>: [<span class="s">"React"</span>, <span class="s">"JavaScript"</span>],
+  <span class="k">"backend"</span>: [<span class="s">"Node.js"</span>, <span class="s">"Express"</span>, <span class="s">"MySQL"</span>],
+  <span class="k">"available"</span>: <span class="b">true</span>
+}</code></pre>
+            </div>
         </div>
 
-        <p class="intro-line">
-            Hi! i'm <span class="intro-highlight">Charles Q. Rendora</span>, a Junior Web Developer
-            and Software Engineer focused on building simple, reliable, and practical web applications.
-            I'm continuously improving my skills in Java, HTML, CSS, and backend development.
-        </p>
+        <a href="#skills" class="scroll-hint" aria-label="Scroll down">
+            <span>scroll</span><i class="fa-solid fa-arrow-down"></i>
+        </a>
     </section>
 
-    <section class="skills-section" id="skills">
-        <h2 class="skills-title">Skills</h2>
+    <!-- Marquee band -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span>React</span><i>✦</i><span>Node.js</span><i>✦</i><span>Express</span><i>✦</i><span>MySQL</span><i>✦</i>
+            <span>Java</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Figma</span><i>✦</i><span>Git</span><i>✦</i>
+            <span>React</span><i>✦</i><span>Node.js</span><i>✦</i><span>Express</span><i>✦</i><span>MySQL</span><i>✦</i>
+            <span>Java</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Figma</span><i>✦</i><span>Git</span><i>✦</i>
+        </div>
+    </div>
 
-        <div class="skills-grid">
-            <div class="skill-card">
-                <i class="fa-solid fa-code skill-icon"></i>
-                <span>Java</span>
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+        <div class="section-head reveal">
+            <span class="section-num">01</span>
+            <h2 class="section-title">The <em>stack</em></h2>
+            <p class="section-sub">Tools I use to turn ideas into working software — front to back.</p>
+        </div>
+
+        <div class="stack-groups">
+            <div class="stack-group reveal">
+                <span class="stack-label">Frontend</span>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fa-brands fa-react skill-icon"></i>
+                        <span class="skill-name">React</span>
+                        <span class="skill-tag">UI components</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-brands fa-js skill-icon"></i>
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-tag">ES6+</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-brands fa-html5 skill-icon"></i>
+                        <span class="skill-name">HTML &amp; CSS</span>
+                        <span class="skill-tag">responsive · flexbox · grid · animations</span>
+                    </div>
+                </div>
             </div>
 
-            <div class="skill-card">
-                <i class="fa-brands fa-html5 skill-icon"></i>
-                <span>HTML</span>
+            <div class="stack-group reveal">
+                <span class="stack-label">Backend &amp; databases</span>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fa-brands fa-node-js skill-icon"></i>
+                        <span class="skill-name">Node.js</span>
+                        <span class="skill-tag">server-side JS</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-route skill-icon"></i>
+                        <span class="skill-name">Express.js</span>
+                        <span class="skill-tag">APIs · routing</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-database skill-icon"></i>
+                        <span class="skill-name">MySQL &amp; SQL</span>
+                        <span class="skill-tag">queries · joins · CRUD</span>
+                    </div>
+                </div>
             </div>
 
-            <div class="skill-card">
-                <i class="fa-brands fa-css3-alt skill-icon"></i>
-                <span>CSS</span>
+            <div class="stack-group reveal">
+                <span class="stack-label">Programming &amp; data structures</span>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fa-brands fa-java skill-icon"></i>
+                        <span class="skill-name">Java</span>
+                        <span class="skill-tag">OOP · encapsulation · inheritance · overloading</span>
+                    </div>
+                    <div class="skill-card skill-card--wide">
+                        <i class="fa-solid fa-diagram-project skill-icon"></i>
+                        <span class="skill-name">Data structures</span>
+                        <span class="skill-tag">linked list · binary search tree · DFS &amp; BFS graph traversal · heap priority queue</span>
+                    </div>
+                </div>
             </div>
 
-            <div class="skill-card">
-                <i class="fa-solid fa-database skill-icon"></i>
-                <span>MySQL</span>
-            </div>
-
-            <div class="skill-card">
-                <i class="fa-solid fa-leaf skill-icon"></i>
-                <span>Spring Boot</span>
-            </div>
-
-            <div class="skill-card">
-                <i class="fa-solid fa-code-branch skill-icon"></i>
-                <span>Git &amp; GitHub</span>
+            <div class="stack-group reveal">
+                <span class="stack-label">Tools</span>
+                <ul class="tool-chips">
+                    <li><i class="fa-brands fa-git-alt"></i> Git &amp; GitHub</li>
+                    <li><i class="fa-solid fa-code"></i> Visual Studio Code</li>
+                    <li><i class="fa-brands fa-figma"></i> Figma</li>
+                    <li><i class="fa-solid fa-table"></i> MySQL Workbench</li>
+                </ul>
             </div>
         </div>
     </section>
-        <section class="about-section" id="about">
-        <h2 class="about-title reveal">About Me</h2>
 
-        <p class="about-box reveal">
-            I'm <span class="intro-highlight">Charles Q. Rendora</span>, an IT graduate who enjoys
-            building simple, reliable, and practical web applications. I'm focused on Java and
-            backend development, and I'm looking for a junior role where I can keep learning
-            and contribute to a real team.
-        </p>
-
-        <div class="about-grid reveal">
-            <div class="skill-card about-card">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <span>Education</span>
-                <p class="card-note">BSIT, STI College Novaliches</p>
-            </div>
-
-            <div class="skill-card about-card">
-                <i class="fa-solid fa-bullseye"></i>
-                <span>Focus</span>
-                <p class="card-note">Java and backend development</p>
-            </div>
-
-            <div class="skill-card about-card">
-                <i class="fa-solid fa-rocket"></i>
-                <span>Goal</span>
-                <p class="card-note">Junior developer role</p>
-            </div>
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+        <div class="section-head reveal">
+            <span class="section-num">02</span>
+            <h2 class="section-title">Selected <em>work</em></h2>
+            <p class="section-sub">Things I've designed, built and shipped.</p>
         </div>
 
-        <p class="learning-line reveal">
-            Currently learning: <span class="intro-highlight">Spring Boot, REST APIs, MySQL</span>
-        </p>
+        <div class="projects-grid">
+            <article class="project-card project-card--featured reveal">
+                <div class="project-preview preview-urbn" aria-hidden="true">
+                    <div class="browser-bar"><span></span><span></span><span></span><em>urbn-thrift.vercel.app</em></div>
+                    <div class="urbn-mock">
+                        <div class="urbn-nav"><b>URBN</b><i>Home</i><i>New Arrival</i><i>About Us</i></div>
+                        <div class="urbn-hero">Streetwear<br>for the <u>city</u>.</div>
+                        <div class="urbn-items"><span></span><span></span><span></span><span></span></div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-tag">Lead Programmer</span>
+                        <span class="project-year">Full-stack e-commerce</span>
+                    </div>
+                    <h3 class="project-title">URBN — Full-Stack E-Commerce</h3>
+                    <ul class="project-points">
+                        <li>Designed the UI in Figma and built a responsive e-commerce site for an urban-fashion thrift shop, with Home, New Arrival and About Us pages.</li>
+                        <li>Developed the frontend in React and the backend in Node.js, with a MySQL database for the shop's data.</li>
+                        <li>Connected frontend, backend and database into one working full-stack application.</li>
+                    </ul>
+                    <ul class="project-stack">
+                        <li>React</li><li>Node.js</li><li>MySQL</li><li>Figma</li>
+                    </ul>
+                    <div class="project-links">
+                        <a class="btn btn-primary" href="https://urbn-thrift.vercel.app" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-right"></i></a>
+                        <a class="btn btn-ghost" href="https://github.com/Charlez121/HCI-PROJECT" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-preview preview-portfolio" aria-hidden="true">
+                    <div class="browser-bar"><span></span><span></span><span></span><em>portfolio</em></div>
+                    <div class="pf-mock">
+                        <b>Charles<br><em>Rendora.</em></b>
+                        <code>GET /api/v1/developers/charles<br>200 OK</code>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-tag">Independent</span>
+                        <span class="project-year">Website</span>
+                    </div>
+                    <h3 class="project-title">Personal portfolio</h3>
+                    <ul class="project-points">
+                        <li>Single-page site with smooth-scroll sections and scroll-reveal animations.</li>
+                        <li>Mobile layout that turns the navigation into a bottom bar.</li>
+                        <li>Click-to-copy email card and a downloadable CV.</li>
+                    </ul>
+                    <ul class="project-stack">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                    </ul>
+                    <div class="project-links">
+                        <a class="btn btn-ghost" href="https://github.com/Charlez121/Portfolio" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card project-card--next reveal">
+                <div class="next-inner">
+                    <div class="project-meta">
+                        <span class="project-tag">Academic</span>
+                        <span class="project-year">Java</span>
+                    </div>
+                    <h3 class="project-title">Java <em>data structures</em></h3>
+<pre class="next-code"><code><span class="k">class</span> BST {
+  BSTNode root;
+  <span class="k">void</span> insert(<span class="k">int</span> v) { ... }
+}</code></pre>
+                    <ul class="project-points">
+                        <li>Playlist simulation using a singly linked list.</li>
+                        <li>Binary search tree operations (BSTNode, BST and Main classes).</li>
+                        <li>Heap-based priority queue with Task and Main classes.</li>
+                    </ul>
+                    <a class="btn btn-ghost" href="https://github.com/Charlez121" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> @Charlez121</a>
+                </div>
+            </article>
+        </div>
     </section>
-        <section class="contact-section" id="contact">
-        <h2 class="contact-title reveal">Contact</h2>
 
-        <div class="availability reveal">
-            <span class="status-dot"></span>
-            Open to junior roles
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="section-head reveal">
+            <span class="section-num">03</span>
+            <h2 class="section-title">About <em>me</em></h2>
         </div>
 
-        <p class="contact-text reveal">
-            Have a project or an opening in mind? Let's talk.
-        </p>
+        <div class="about-layout">
+            <div>
+                <p class="about-lead reveal">
+                    I'm <strong>Charles Q. Rendora</strong>, a BSIT student with hands-on experience in
+                    Java, data structures and full-stack web development. I built <strong>URBN</strong>, a
+                    full e-commerce site with React, Node.js and MySQL. I focus on building
+                    <mark>simple, reliable, and practical</mark> web applications — I'm quick to learn
+                    new tools and comfortable working through problems step by step.
+                </p>
+            </div>
 
-        <div class="contact-grid reveal">
-            <div class="skill-card contact-card" id="copy-email" data-email="rendora.charles.quinisio@gmail.com">
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <span class="timeline-label"><i class="fa-solid fa-graduation-cap"></i> Education</span>
+                    <h3>STI College Novaliches</h3>
+                    <p>Bachelor of Science in Information Technology</p>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <span class="timeline-label"><i class="fa-solid fa-code"></i> Lead Programmer</span>
+                    <h3>URBN E-Commerce</h3>
+                    <p>Led development of a full-stack shop with React, Node.js and MySQL.</p>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <span class="timeline-label"><i class="fa-solid fa-headset"></i> Work · 2022</span>
+                    <h3>8Exile — Gamer / Customer Support</h3>
+                    <p>Handled day-to-day operations of an online platform: monitoring the site,
+                        supporting customers, updating content and reporting issues.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="section-head reveal">
+            <span class="section-num">04</span>
+            <h2 class="contact-big">Have a project<br>or an opening? <em>Let's talk.</em></h2>
+        </div>
+
+        <div class="contact-grid">
+            <button class="contact-card reveal" id="copy-email" data-email="rendoracharles@gmail.com" type="button">
                 <i class="fa-solid fa-envelope"></i>
-                <span>Email</span>
-                <p class="card-note" id="email-note">Click to copy</p>
-            </div>
+                <span class="contact-label">Email</span>
+                <span class="contact-note" id="email-note">Click to copy</span>
+                <i class="fa-solid fa-arrow-right arrow"></i>
+            </button>
 
-            <a class="skill-card contact-card" href="https://github.com/yourusername" target="_blank" rel="noopener">
+            <a class="contact-card reveal" href="https://github.com/Charlez121" target="_blank" rel="noopener">
                 <i class="fa-brands fa-github"></i>
-                <span>GitHub</span>
-                <p class="card-note">@Charlez121</p>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-note">@Charlez121</span>
+                <i class="fa-solid fa-arrow-right arrow"></i>
             </a>
 
-
-            <a class="skill-card contact-card" href="https://www.facebook.com/profile.php?id=61570694217238" target="_blank" rel="noopener">
+            <a class="contact-card reveal" href="https://www.facebook.com/profile.php?id=61570694217238" target="_blank" rel="noopener">
                 <i class="fa-brands fa-facebook"></i>
-                <span>Facebook</span>
-                <p class="card-note">/Charles Rendora</p>
+                <span class="contact-label">Facebook</span>
+                <span class="contact-note">/Charles Rendora</span>
+                <i class="fa-solid fa-arrow-right arrow"></i>
+            </a>
+
+            <a class="contact-card reveal" href="https://www.tiktok.com/@charlez366" target="_blank" rel="noopener">
+                <i class="fa-brands fa-tiktok"></i>
+                <span class="contact-label">TikTok</span>
+                <span class="contact-note">@charlez366</span>
+                <i class="fa-solid fa-arrow-right arrow"></i>
             </a>
         </div>
 
-        <a class="cv-btn reveal" href="CV/Rendora-Charles-Resume.pdf" download>
-            <i class="fa-solid fa-download"></i> Download CV
+        <a class="btn btn-primary btn-lg reveal" href="CV/Charles-Rendora-Resume.pdf" download>
+            <i class="fa-solid fa-download"></i> Download my CV
         </a>
 
-        <footer class="contact-footer">
+        <footer class="site-footer">
+            <span>© 2026 Charles Q. Rendora · Quezon City, Philippines</span>
+            <span class="footer-mono">built with HTML, CSS &amp; coffee</span>
             <a href="#home"><i class="fa-solid fa-arrow-up"></i> Back to top</a>
-            <span>·</span>
-            <span>© 2026 Charles Q. Rendora</span>
         </footer>
     </section>
 
